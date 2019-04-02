@@ -1,0 +1,1 @@
+<pre> no dodalam footerka i co</pre>
